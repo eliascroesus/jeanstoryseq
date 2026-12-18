@@ -1,0 +1,5 @@
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0c0f12}
+.c{position:absolute;left:140px;top:500px;width:800px;height:800px;border-radius:50%;
+background:radial-gradient(circle at 50% 45%,#173d27 0%,#10261a 55%,#0c1a12 100%);
+box-shadow:inset 0 0 0 14px #7ef5a0,0 0 60px rgba(110,240,150,.45),inset 0 0 70px rgba(110,240,150,.35)}
+svg{position:absolute;left:330px;top:690px;width:420px;height:420px;color:#9cf7b6;filter:drop-shadow(0 0 14px rgba(120,245,160,.85)) drop-shadow(0 0 4px rgba(170,255,200,.9))}

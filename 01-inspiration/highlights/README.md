@@ -22,3 +22,6 @@ All files are `Screenshot 2026-11-11 at <time>.png`, from a trading creator's "s
 | 13.57.02 | Night restaurant LARP | Discord screenshot collage left/right, italic serif list top right: "$25k month for Tarik / $10k month for Mikey / … / All in one day." | List caption naming several students' wins |
 
 **Pattern:** one win per story, almost no copy (1–3 short lines), the screenshot is the hero. Three repeatable formats: plain dark, bright LARP + single screenshot, night LARP + collage. Music on every story.
+
+| `cover-icons-reference-neon-green.png` | Highlight **cover** style reference: neon green line icons (palm, candles, quote, book, mic, trophy) in dark green circles with a glowing ring | Used for `sequences/2026-12-18_highlight-covers` |
+| `jean-current-highlights-2026-12.png` | Jean's current highlights (Dec 2026): My life, Codes, Results, FTMO, ".", Coyote🐎. Mixed photo covers, not optimised | Baseline for the new lineup |
