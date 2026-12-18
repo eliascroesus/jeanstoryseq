@@ -1,0 +1,6 @@
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;position:relative}
+.bg{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;object-position:50% 50%}
+.shade{position:absolute;inset:0}
+.row{position:absolute;left:0;right:0;text-align:center;line-height:1.62;font-size:58px;z-index:3}
+.l{display:inline;background:#fff;color:#111;font-family:'Poppins',sans-serif;font-weight:600;padding:10px 26px;border-radius:16px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.card{position:absolute;left:230px;top:395px;width:620px;border-radius:28px;box-shadow:0 26px 70px rgba(0,0,0,.6);z-index:2}
