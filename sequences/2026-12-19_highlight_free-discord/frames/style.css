@@ -1,0 +1,13 @@
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;position:relative}
+.bg{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.shade{position:absolute;inset:0}
+.stack{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:20px;padding:0 50px;z-index:3}
+.row{max-width:960px;text-align:center;line-height:1.62;text-wrap:balance}
+.l{display:inline;background:#fff;color:#111;font-family:'Poppins',sans-serif;font-weight:500;padding:9px 22px;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.big .l{font-weight:700}
+b{font-weight:700}.hl{color:#c8911a;font-weight:600}.pain{color:#e0383e;font-weight:600}
+.card{position:absolute;border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.6);z-index:2}
+.q{position:absolute;left:140px;right:140px;z-index:3;background:#fff;border-radius:34px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.55);text-align:center}
+.q .top{background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af);color:#fff;font:600 34px 'Poppins',sans-serif;padding:22px 30px}
+.q .txt{color:#111;font:600 50px/1.25 'Poppins',sans-serif;padding:34px 40px 40px}
+.diag{position:absolute;left:90px;right:90px;z-index:2;background:#fff;border-radius:28px;box-shadow:0 24px 70px rgba(0,0,0,.55);padding:20px}
